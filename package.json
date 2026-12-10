@@ -87,7 +87,7 @@
     "eslint-plugin-n": "18.3.0",
     "eslint-plugin-promise": "7.3.0",
     "globals": "15.15.0",
-    "minimatch": "^10.2.6",
+    "minimatch": "^11.0.10",
     "prettier": "3.9.7",
     "prettier-plugin-solidity": "2.4.1",
     "rimraf": "6.1.3",
