@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 
-pragma solidity ^0.8.27 || 0.9.0;
+pragma solidity ^0.8.27;
 
 import { TransientLock, TransientLockLib } from "../libraries/TransientLock.sol";
 
